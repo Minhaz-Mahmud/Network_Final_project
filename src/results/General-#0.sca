@@ -1,0 +1,215 @@
+version 3
+run General-0-20251030-03:50:14-14480
+attr configname General
+attr datetime 20251030-03:50:14
+attr datetimef 20251030-035014
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network CompleteNetwork
+attr processid 14480
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network CompleteNetwork
+config sim-time-limit 120s
+config *.router.ipAddress "\"192.168.1.1\""
+config *.dnsServer.ipAddress "\"192.168.1.20\""
+config *.dnsServer.lookupDelay 0.05s
+config *.tftpServer.ipAddress "\"192.168.1.100\""
+config *.tftpServer.chunkSize 512B
+config *.tftpServer.processingDelay 0.1s
+config *.tftpServer.enableEncryption true
+config **.scalar-recording true
+config **.vector-recording true
+
+par CompleteNetwork.client[0].out.channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.client[0].out.channel disabled false
+attr mutable ""
+par CompleteNetwork.client[0].out.channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.client[0].out.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.client[0].out.channel ber 0
+attr mutable ""
+par CompleteNetwork.client[0].out.channel per 0
+attr mutable ""
+par CompleteNetwork.router.out[0].channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.router.out[0].channel disabled false
+attr mutable ""
+par CompleteNetwork.router.out[0].channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.router.out[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.router.out[0].channel ber 0
+attr mutable ""
+par CompleteNetwork.router.out[0].channel per 0
+attr mutable ""
+par CompleteNetwork.client[1].out.channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.client[1].out.channel disabled false
+attr mutable ""
+par CompleteNetwork.client[1].out.channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.client[1].out.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.client[1].out.channel ber 0
+attr mutable ""
+par CompleteNetwork.client[1].out.channel per 0
+attr mutable ""
+par CompleteNetwork.router.out[1].channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.router.out[1].channel disabled false
+attr mutable ""
+par CompleteNetwork.router.out[1].channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.router.out[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.router.out[1].channel ber 0
+attr mutable ""
+par CompleteNetwork.router.out[1].channel per 0
+attr mutable ""
+par CompleteNetwork.client[2].out.channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.client[2].out.channel disabled false
+attr mutable ""
+par CompleteNetwork.client[2].out.channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.client[2].out.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.client[2].out.channel ber 0
+attr mutable ""
+par CompleteNetwork.client[2].out.channel per 0
+attr mutable ""
+par CompleteNetwork.router.out[2].channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.router.out[2].channel disabled false
+attr mutable ""
+par CompleteNetwork.router.out[2].channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.router.out[2].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.router.out[2].channel ber 0
+attr mutable ""
+par CompleteNetwork.router.out[2].channel per 0
+attr mutable ""
+par CompleteNetwork.router.out[3].channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.router.out[3].channel disabled false
+attr mutable ""
+par CompleteNetwork.router.out[3].channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.router.out[3].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.router.out[3].channel ber 0
+attr mutable ""
+par CompleteNetwork.router.out[3].channel per 0
+attr mutable ""
+par CompleteNetwork.dnsServer.out.channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.dnsServer.out.channel disabled false
+attr mutable ""
+par CompleteNetwork.dnsServer.out.channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.dnsServer.out.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.dnsServer.out.channel ber 0
+attr mutable ""
+par CompleteNetwork.dnsServer.out.channel per 0
+attr mutable ""
+par CompleteNetwork.router.out[4].channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.router.out[4].channel disabled false
+attr mutable ""
+par CompleteNetwork.router.out[4].channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.router.out[4].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.router.out[4].channel ber 0
+attr mutable ""
+par CompleteNetwork.router.out[4].channel per 0
+attr mutable ""
+par CompleteNetwork.tftpServer.out.channel typename "\"multi_client.EthernetChannel\""
+par CompleteNetwork.tftpServer.out.channel disabled false
+attr mutable ""
+par CompleteNetwork.tftpServer.out.channel delay 0.0005s
+attr mutable ""
+attr unit s
+par CompleteNetwork.tftpServer.out.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par CompleteNetwork.tftpServer.out.channel ber 0
+attr mutable ""
+par CompleteNetwork.tftpServer.out.channel per 0
+attr mutable ""
+par CompleteNetwork.client[0] typename "\"multi_client.NetworkClient\""
+par CompleteNetwork.client[0] ipAddress "\"192.168.1.10\""
+par CompleteNetwork.client[0] serverHostname "\"fileserver.com\""
+par CompleteNetwork.client[0] routerIP "\"192.168.1.1\""
+par CompleteNetwork.client[0] dnsIP "\"192.168.1.20\""
+par CompleteNetwork.client[0] filename "\"test.txt\""
+par CompleteNetwork.client[0] fileSize 1024B
+attr unit B
+par CompleteNetwork.client[0] requestDelay 1s
+attr unit s
+par CompleteNetwork.client[0] mode "\"download\""
+par CompleteNetwork.client[0] chunkSize 512B
+attr unit B
+par CompleteNetwork.client[1] typename "\"multi_client.NetworkClient\""
+par CompleteNetwork.client[1] ipAddress "\"192.168.1.10\""
+par CompleteNetwork.client[1] serverHostname "\"fileserver.com\""
+par CompleteNetwork.client[1] routerIP "\"192.168.1.1\""
+par CompleteNetwork.client[1] dnsIP "\"192.168.1.20\""
+par CompleteNetwork.client[1] filename "\"test.txt\""
+par CompleteNetwork.client[1] fileSize 1024B
+attr unit B
+par CompleteNetwork.client[1] requestDelay 1s
+attr unit s
+par CompleteNetwork.client[1] mode "\"download\""
+par CompleteNetwork.client[1] chunkSize 512B
+attr unit B
+par CompleteNetwork.client[2] typename "\"multi_client.NetworkClient\""
+par CompleteNetwork.client[2] ipAddress "\"192.168.1.10\""
+par CompleteNetwork.client[2] serverHostname "\"fileserver.com\""
+par CompleteNetwork.client[2] routerIP "\"192.168.1.1\""
+par CompleteNetwork.client[2] dnsIP "\"192.168.1.20\""
+par CompleteNetwork.client[2] filename "\"test.txt\""
+par CompleteNetwork.client[2] fileSize 1024B
+attr unit B
+par CompleteNetwork.client[2] requestDelay 1s
+attr unit s
+par CompleteNetwork.client[2] mode "\"download\""
+par CompleteNetwork.client[2] chunkSize 512B
+attr unit B
+par CompleteNetwork.router typename "\"multi_client.Router\""
+par CompleteNetwork.router ipAddress "\"192.168.1.1\""
+par CompleteNetwork.dnsServer typename "\"multi_client.DNSServer\""
+par CompleteNetwork.dnsServer ipAddress "\"192.168.1.20\""
+par CompleteNetwork.dnsServer lookupDelay 0.05s
+attr unit s
+par CompleteNetwork.tftpServer typename "\"multi_client.NetworkServer\""
+par CompleteNetwork.tftpServer ipAddress "\"192.168.1.100\""
+par CompleteNetwork.tftpServer chunkSize 512B
+attr unit B
+par CompleteNetwork.tftpServer processingDelay 0.1s
+attr unit s
+par CompleteNetwork.tftpServer enableEncryption true
+par CompleteNetwork typename "\"multi_client.CompleteNetwork\""
+par CompleteNetwork numClients 3
+
